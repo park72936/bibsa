@@ -1,0 +1,1 @@
+эхо "# bibsa" >> README.md
